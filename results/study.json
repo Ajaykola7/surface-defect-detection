@@ -1,0 +1,366 @@
+{
+ "detectors": {
+  "Contrast rule": {
+   "false_rejects": 0.01,
+   "scratch": {
+    "auroc": 0.675995,
+    "caught": 0.045,
+    "located": 0.515
+   },
+   "stain": {
+    "auroc": 0.540895,
+    "caught": 0.04,
+    "located": 0.225
+   },
+   "bubble": {
+    "auroc": 0.812,
+    "caught": 0.255,
+    "located": 0.68
+   },
+   "pinhole": {
+    "auroc": 0.843835,
+    "caught": 0.405,
+    "located": 0.75
+   }
+  },
+  "Learned from good parts only": {
+   "false_rejects": 0.008,
+   "scratch": {
+    "auroc": 0.99998,
+    "caught": 1.0,
+    "located": 1.0
+   },
+   "stain": {
+    "auroc": 0.9017000000000001,
+    "caught": 0.55,
+    "located": 0.78
+   },
+   "bubble": {
+    "auroc": 0.9999450000000001,
+    "caught": 0.995,
+    "located": 1.0
+   },
+   "pinhole": {
+    "auroc": 1.0,
+    "caught": 1.0,
+    "located": 1.0
+   }
+  }
+ },
+ "cnn_by_labels": {
+  "8": {
+   "false_rejects": 0.012999999999999998,
+   "scratch": {
+    "auroc": 0.867995,
+    "caught": 0.3416666666666666,
+    "located": 0.8583333333333334,
+    "caught_range": [
+     0.01,
+     0.86
+    ]
+   },
+   "stain": {
+    "auroc": 0.8298083333333333,
+    "caught": 0.295,
+    "located": 0.6733333333333333,
+    "caught_range": [
+     0.095,
+     0.565
+    ]
+   },
+   "bubble": {
+    "auroc": 0.8926683333333334,
+    "caught": 0.4116666666666667,
+    "located": 0.8866666666666667,
+    "caught_range": [
+     0.015,
+     0.93
+    ]
+   },
+   "pinhole": {
+    "auroc": 0.8855416666666667,
+    "caught": 0.32,
+    "located": 0.9066666666666667,
+    "caught_range": [
+     0.015,
+     0.925
+    ]
+   }
+  },
+  "20": {
+   "false_rejects": 0.007666666666666666,
+   "scratch": {
+    "auroc": 0.8986350000000001,
+    "caught": 0.45,
+    "located": 0.8966666666666666,
+    "caught_range": [
+     0.02,
+     0.775
+    ]
+   },
+   "stain": {
+    "auroc": 0.8749633333333334,
+    "caught": 0.4466666666666667,
+    "located": 0.7783333333333333,
+    "caught_range": [
+     0.165,
+     0.76
+    ]
+   },
+   "bubble": {
+    "auroc": 0.9241916666666666,
+    "caught": 0.5633333333333334,
+    "located": 0.9049999999999999,
+    "caught_range": [
+     0.065,
+     0.925
+    ]
+   },
+   "pinhole": {
+    "auroc": 0.8962466666666667,
+    "caught": 0.455,
+    "located": 0.915,
+    "caught_range": [
+     0.02,
+     0.94
+    ]
+   }
+  },
+  "40": {
+   "false_rejects": 0.008333333333333333,
+   "scratch": {
+    "auroc": 0.9521166666666666,
+    "caught": 0.465,
+    "located": 0.9499999999999998,
+    "caught_range": [
+     0.17,
+     0.62
+    ]
+   },
+   "stain": {
+    "auroc": 0.9266599999999999,
+    "caught": 0.62,
+    "located": 0.875,
+    "caught_range": [
+     0.565,
+     0.665
+    ]
+   },
+   "bubble": {
+    "auroc": 0.9753116666666667,
+    "caught": 0.6883333333333334,
+    "located": 0.98,
+    "caught_range": [
+     0.565,
+     0.765
+    ]
+   },
+   "pinhole": {
+    "auroc": 0.9710866666666668,
+    "caught": 0.5783333333333334,
+    "located": 0.985,
+    "caught_range": [
+     0.45,
+     0.645
+    ]
+   }
+  },
+  "160": {
+   "false_rejects": 0.01,
+   "scratch": {
+    "auroc": 0.9795616666666667,
+    "caught": 0.6666666666666666,
+    "located": 0.9883333333333333,
+    "caught_range": [
+     0.425,
+     0.895
+    ]
+   },
+   "stain": {
+    "auroc": 0.9609233333333335,
+    "caught": 0.7966666666666667,
+    "located": 0.9366666666666666,
+    "caught_range": [
+     0.76,
+     0.83
+    ]
+   },
+   "bubble": {
+    "auroc": 0.993475,
+    "caught": 0.8883333333333333,
+    "located": 0.9966666666666667,
+    "caught_range": [
+     0.79,
+     0.96
+    ]
+   },
+   "pinhole": {
+    "auroc": 0.9989566666666666,
+    "caught": 0.9633333333333333,
+    "located": 1.0,
+    "caught_range": [
+     0.94,
+     1.0
+    ]
+   }
+  }
+ },
+ "cnn_left_out": {
+  "scratch": {
+   "false_rejects": 0.008666666666666668,
+   "scratch": {
+    "auroc": 0.9702416666666666,
+    "caught": 0.7166666666666667,
+    "located": 0.9700000000000001,
+    "caught_range": [
+     0.565,
+     0.82
+    ]
+   },
+   "stain": {
+    "auroc": 0.9637883333333334,
+    "caught": 0.7949999999999999,
+    "located": 0.9366666666666666,
+    "caught_range": [
+     0.775,
+     0.815
+    ]
+   },
+   "bubble": {
+    "auroc": 0.9925483333333333,
+    "caught": 0.8916666666666667,
+    "located": 0.9966666666666667,
+    "caught_range": [
+     0.81,
+     0.935
+    ]
+   },
+   "pinhole": {
+    "auroc": 0.9980133333333333,
+    "caught": 0.9416666666666668,
+    "located": 0.9983333333333334,
+    "caught_range": [
+     0.91,
+     0.975
+    ]
+   }
+  },
+  "stain": {
+   "false_rejects": 0.01933333333333333,
+   "scratch": {
+    "auroc": 0.9999983333333334,
+    "caught": 1.0,
+    "located": 1.0,
+    "caught_range": [
+     1.0,
+     1.0
+    ]
+   },
+   "stain": {
+    "auroc": 0.8765316666666667,
+    "caught": 0.535,
+    "located": 0.7883333333333334,
+    "caught_range": [
+     0.475,
+     0.61
+    ]
+   },
+   "bubble": {
+    "auroc": 1.0,
+    "caught": 1.0,
+    "located": 1.0,
+    "caught_range": [
+     1.0,
+     1.0
+    ]
+   },
+   "pinhole": {
+    "auroc": 1.0,
+    "caught": 1.0,
+    "located": 1.0,
+    "caught_range": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "bubble": {
+   "false_rejects": 0.009666666666666667,
+   "scratch": {
+    "auroc": 0.9395349999999999,
+    "caught": 0.47833333333333333,
+    "located": 0.9700000000000001,
+    "caught_range": [
+     0.33,
+     0.67
+    ]
+   },
+   "stain": {
+    "auroc": 0.9628466666666666,
+    "caught": 0.79,
+    "located": 0.9466666666666667,
+    "caught_range": [
+     0.735,
+     0.86
+    ]
+   },
+   "bubble": {
+    "auroc": 0.9769249999999999,
+    "caught": 0.7916666666666666,
+    "located": 0.9883333333333333,
+    "caught_range": [
+     0.64,
+     0.95
+    ]
+   },
+   "pinhole": {
+    "auroc": 0.9912550000000001,
+    "caught": 0.8516666666666667,
+    "located": 0.9983333333333334,
+    "caught_range": [
+     0.67,
+     1.0
+    ]
+   }
+  },
+  "pinhole": {
+   "false_rejects": 0.009000000000000001,
+   "scratch": {
+    "auroc": 0.9903116666666666,
+    "caught": 0.7933333333333333,
+    "located": 1.0,
+    "caught_range": [
+     0.705,
+     0.86
+    ]
+   },
+   "stain": {
+    "auroc": 0.9694216666666667,
+    "caught": 0.8316666666666667,
+    "located": 0.9500000000000001,
+    "caught_range": [
+     0.785,
+     0.885
+    ]
+   },
+   "bubble": {
+    "auroc": 0.998155,
+    "caught": 0.9533333333333333,
+    "located": 1.0,
+    "caught_range": [
+     0.94,
+     0.965
+    ]
+   },
+   "pinhole": {
+    "auroc": 0.9997583333333333,
+    "caught": 0.9933333333333333,
+    "located": 1.0,
+    "caught_range": [
+     0.985,
+     1.0
+    ]
+   }
+  }
+ }
+}
