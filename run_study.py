@@ -75,7 +75,7 @@ def figure(path, normal, cnn, unseen, results):
     ax.set_yticks([0, 25, 50, 75, 100])
     ax.set_title("Defects caught, %, at 1% false rejects")
     ax.legend(frameon=False, fontsize=8, ncol=2, loc="upper center", columnspacing=1.0)
-    fig.savefig(path, dpi=110, bbox_inches="tight")
+    fig.savefig(path, dpi=110, bbox_inches="tight", metadata={"Software": None})
 
 
 def main():
